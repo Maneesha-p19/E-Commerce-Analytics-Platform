@@ -122,6 +122,8 @@ This platform showcases real-world data engineering skills by building an automa
    - Dashboard: http://localhost:3000
    - API Docs: http://localhost:8001/docs
 
+<img width="1113" height="802" alt="image" src="https://github.com/user-attachments/assets/7d39b39f-809b-4584-9b8b-6ee2f724a42b" />
+<img width="1111" height="592" alt="image" src="https://github.com/user-attachments/assets/24749f65-cc7b-4100-bb26-7b1f4e5596ec" />
 
 
 ## 📁 Project Structure
