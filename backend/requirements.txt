@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+motor
+pymongo
+pandas
+numpy
+requests
+apscheduler
+python-dotenv
